@@ -1,0 +1,8 @@
+{
+  "verilog.linting.linter": "xvlog",
+  "verilog.linting.xvlog.arguments": "--sv --initfile C:/Users/Brian/Desktop/sv/final/.vscode/xsim.ini -L game_lib",
+  "verilog.linting.xvlog.includePath": [
+    "final.srcs/sources_1/new/pkg",
+    "final.srcs/sources_1/new/assets"
+  ]
+}

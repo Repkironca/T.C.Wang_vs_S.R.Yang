@@ -1,0 +1,676 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Wed Dec  9 13:41:08 2026
+| Host         : LAPTOP-OQ1R9KFV running 64-bit major release  (build 9200)
+| Command      : report_drc -file C:/Users/Brian/Desktop/sv/final/synth_reports/top_master_impl_drc.rpt
+| Design       : top_master
+| Device       : xc7a35tcpg236-1
+| Speed File   : -1
+| Design State : Fully Routed
+--------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: top_master
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max violations: <unlimited>
+             Violations found: 82
++-----------+----------+----------------------------+------------+
+| Rule      | Severity | Description                | Violations |
++-----------+----------+----------------------------+------------+
+| CHECK-3   | Warning  | Report rule limit reached  | 1          |
+| DPIP-1    | Warning  | Input pipelining           | 13         |
+| DPOP-1    | Warning  | PREG Output pipelining     | 7          |
+| DPOP-2    | Warning  | MREG Output pipelining     | 7          |
+| DPOR-1    | Warning  | Asynchronous load check    | 32         |
+| REQP-1839 | Warning  | RAMB36 async control check | 20         |
+| REQP-1840 | Warning  | RAMB18 async control check | 2          |
++-----------+----------+----------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+CHECK-3#1 Warning
+Report rule limit reached  
+REQP-1839 rule limit reached: 20 violations have been found.
+Related violations: <none>
+
+DPIP-1#1 Warning
+Input pipelining  
+DSP u_engine/u_arbiter/new_shield5 input u_engine/u_arbiter/new_shield5/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#2 Warning
+Input pipelining  
+DSP u_engine/u_arbiter/new_shield7 input u_engine/u_arbiter/new_shield7/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#3 Warning
+Input pipelining  
+DSP u_engine/u_arbiter/seff_dmg4 input u_engine/u_arbiter/seff_dmg4/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#4 Warning
+Input pipelining  
+DSP u_engine/u_arbiter/seff_dmg6 input u_engine/u_arbiter/seff_dmg6/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#5 Warning
+Input pipelining  
+DSP u_engine/u_arbiter/seff_dmg6 input u_engine/u_arbiter/seff_dmg6/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#6 Warning
+Input pipelining  
+DSP u_engine/u_proj_aoe/p_0_out input u_engine/u_proj_aoe/p_0_out/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#7 Warning
+Input pipelining  
+DSP u_engine/u_proj_aoe/p_0_out input u_engine/u_proj_aoe/p_0_out/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#8 Warning
+Input pipelining  
+DSP u_engine/u_proj_aoe/p_0_out__0 input u_engine/u_proj_aoe/p_0_out__0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#9 Warning
+Input pipelining  
+DSP u_engine/u_proj_aoe/p_0_out__0 input u_engine/u_proj_aoe/p_0_out__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#10 Warning
+Input pipelining  
+DSP u_vga_1p/aoe_hit_c4 input u_vga_1p/aoe_hit_c4/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#11 Warning
+Input pipelining  
+DSP u_vga_1p/aoe_hit_c4 input u_vga_1p/aoe_hit_c4/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#12 Warning
+Input pipelining  
+DSP u_vga_1p/aoe_hit_c5 input u_vga_1p/aoe_hit_c5/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#13 Warning
+Input pipelining  
+DSP u_vga_1p/aoe_hit_c5 input u_vga_1p/aoe_hit_c5/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPOP-1#1 Warning
+PREG Output pipelining  
+DSP u_engine/u_arbiter/new_shield5 output u_engine/u_arbiter/new_shield5/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#2 Warning
+PREG Output pipelining  
+DSP u_engine/u_arbiter/new_shield7 output u_engine/u_arbiter/new_shield7/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#3 Warning
+PREG Output pipelining  
+DSP u_engine/u_arbiter/seff_dmg4 output u_engine/u_arbiter/seff_dmg4/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#4 Warning
+PREG Output pipelining  
+DSP u_engine/u_arbiter/seff_dmg6 output u_engine/u_arbiter/seff_dmg6/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#5 Warning
+PREG Output pipelining  
+DSP u_engine/u_proj_aoe/p_0_out output u_engine/u_proj_aoe/p_0_out/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#6 Warning
+PREG Output pipelining  
+DSP u_engine/u_proj_aoe/p_0_out__0 output u_engine/u_proj_aoe/p_0_out__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#7 Warning
+PREG Output pipelining  
+DSP u_vga_1p/aoe_hit_c4 output u_vga_1p/aoe_hit_c4/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-2#1 Warning
+MREG Output pipelining  
+DSP u_engine/u_arbiter/new_shield5 multiplier stage u_engine/u_arbiter/new_shield5/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#2 Warning
+MREG Output pipelining  
+DSP u_engine/u_arbiter/new_shield7 multiplier stage u_engine/u_arbiter/new_shield7/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#3 Warning
+MREG Output pipelining  
+DSP u_engine/u_arbiter/seff_dmg4 multiplier stage u_engine/u_arbiter/seff_dmg4/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#4 Warning
+MREG Output pipelining  
+DSP u_engine/u_arbiter/seff_dmg6 multiplier stage u_engine/u_arbiter/seff_dmg6/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#5 Warning
+MREG Output pipelining  
+DSP u_engine/u_proj_aoe/p_0_out multiplier stage u_engine/u_proj_aoe/p_0_out/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#6 Warning
+MREG Output pipelining  
+DSP u_engine/u_proj_aoe/p_0_out__0 multiplier stage u_engine/u_proj_aoe/p_0_out__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#7 Warning
+MREG Output pipelining  
+DSP u_vga_1p/aoe_hit_c4 multiplier stage u_vga_1p/aoe_hit_c4/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOR-1#1 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][0],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][0],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][0],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][0],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][0],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][0],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][0]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][0]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#2 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][10],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][10],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][10],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][10],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][10],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][10],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][10]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][10]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#3 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][11],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][11],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][11],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][11],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][11],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][11],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][11]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][11]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#4 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][12],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][12],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][12],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][12],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][12],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][12],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][12]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][12]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#5 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][13],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][13],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][13],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][13],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][13],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][13],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][13]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][13]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#6 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][14],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][14],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][14],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][14],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][14],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][14],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][14]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][14]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#7 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][15],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][15],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][15],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][15],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][15],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][15],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][15]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][15]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#8 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][1],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][1],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][1],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][1],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][1],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][1],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][1]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][1]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#9 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][2],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][2],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][2],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][2],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][2],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][2],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][2]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][2]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#10 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][3],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][3],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][3],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][3],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][3],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][3],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][3]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][3]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#11 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][4],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][4],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][4],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][4],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][4],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][4],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][4]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][4]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#12 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][5],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][5],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][5],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][5],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][5],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][5],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][5]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][5]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#13 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][6],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][6],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][6],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][6],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][6],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][6],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][6]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][6]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#14 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][7],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][7],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][7],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][7],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][7],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][7],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][7]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][7]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#15 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][8],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][8],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][8],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][8],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][8],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][8],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][8]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][8]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#16 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vx_fp][9],
+u_engine/u_proj_aoe/projs_reg[1][vx_fp][9],
+u_engine/u_proj_aoe/projs_reg[2][vx_fp][9],
+u_engine/u_proj_aoe/projs_reg[3][vx_fp][9],
+u_engine/u_proj_aoe/projs_reg[4][vx_fp][9],
+u_engine/u_proj_aoe/projs_reg[5][vx_fp][9],
+u_engine/u_proj_aoe/projs_reg[6][vx_fp][9]
+u_engine/u_proj_aoe/projs_reg[7][vx_fp][9]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#17 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][0],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][0],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][0],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][0],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][0],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][0],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][0]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][0]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#18 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][10],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][10],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][10],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][10],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][10],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][10],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][10]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][10]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#19 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][11],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][11],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][11],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][11],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][11],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][11],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][11]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][11]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#20 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][12],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][12],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][12],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][12],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][12],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][12],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][12]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][12]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#21 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][13],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][13],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][13],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][13],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][13],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][13],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][13]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][13]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#22 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][14],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][14],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][14],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][14],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][14],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][14],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][14]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][14]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#23 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][15],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][15],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][15],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][15],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][15],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][15],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][15]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][15]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#24 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][1],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][1],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][1],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][1],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][1],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][1],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][1]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][1]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#25 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][2],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][2],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][2],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][2],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][2],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][2],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][2]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][2]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#26 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][3],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][3],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][3],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][3],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][3],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][3],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][3]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][3]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#27 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][4],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][4],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][4],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][4],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][4],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][4],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][4]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][4]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#28 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][5],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][5],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][5],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][5],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][5],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][5],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][5]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][5]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#29 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][6],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][6],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][6],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][6],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][6],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][6],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][6]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][6]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#30 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][7],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][7],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][7],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][7],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][7],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][7],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][7]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][7]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#31 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][8],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][8],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][8],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][8],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][8],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][8],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][8]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][8]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#32 Warning
+Asynchronous load check  
+DSP u_engine/u_proj_aoe/p_0_out__0 output is connected to registers with an asynchronous reset (u_engine/u_proj_aoe/projs_reg[0][vy_fp][9],
+u_engine/u_proj_aoe/projs_reg[1][vy_fp][9],
+u_engine/u_proj_aoe/projs_reg[2][vy_fp][9],
+u_engine/u_proj_aoe/projs_reg[3][vy_fp][9],
+u_engine/u_proj_aoe/projs_reg[4][vy_fp][9],
+u_engine/u_proj_aoe/projs_reg[5][vy_fp][9],
+u_engine/u_proj_aoe/projs_reg[6][vy_fp][9]
+u_engine/u_proj_aoe/projs_reg[7][vy_fp][9]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+REQP-1839#1 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/heroes_reg[1][anim_state][0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#2 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/heroes_reg[1][anim_state][1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#3 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[10][mtype][0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#4 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[10][mtype][1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#5 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[11][mtype][0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#6 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[11][mtype][1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#7 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[12][mtype][0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#8 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[12][mtype][1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#9 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[13][mtype][0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#10 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[13][mtype][1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#11 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[14][mtype][0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#12 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[14][mtype][1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#13 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[7][mtype][0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#14 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[7][mtype][1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#15 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[8][mtype][0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#16 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[8][mtype][1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#17 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[9][mtype][0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#18 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/minions_reg[9][mtype][1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#19 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/p2_in_eng_reg[move_dy][0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#20 Warning
+RAMB36 async control check  
+The RAMB36E1 u_engine/u_phys_map/tile_a_reg has an input control pin u_engine/u_phys_map/tile_a_reg/ADDRARDADDR[14] (net: u_engine/u_phys_map/ADDRARDADDR[12]) which is driven by a register (u_engine/p2_in_eng_reg[move_dy][1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#1 Warning
+RAMB18 async control check  
+The RAMB18E1 u_vga_1p/u_tilemap_bg/u_tile/rgb_reg_1 has an input control pin u_vga_1p/u_tilemap_bg/u_tile/rgb_reg_1/ENARDEN (net: u_vga_1p/u_tilemap_bg/u_tile/pix_en) which is driven by a register (u_vga_sync/div4_reg[0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#2 Warning
+RAMB18 async control check  
+The RAMB18E1 u_vga_1p/u_tilemap_bg/u_tile/rgb_reg_1 has an input control pin u_vga_1p/u_tilemap_bg/u_tile/rgb_reg_1/ENARDEN (net: u_vga_1p/u_tilemap_bg/u_tile/pix_en) which is driven by a register (u_vga_sync/div4_reg[1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+

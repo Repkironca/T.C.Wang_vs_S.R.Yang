@@ -1,0 +1,26 @@
+# ============================================================================
+# Vivado / Xilinx FPGA .gitignore (Group 13 - 王廷基大戰楊舜仁)
+# ============================================================================
+*.jou
+*.log
+*.str
+*.dmp
+*.pb
+*.wdb
+*.vcd
+.Xil/
+xsim.dir/
+xsim_verify/
+final.cache/
+final.hw/
+final.ip_user_files/
+final.runs/
+final.sim/
+final.gen/
+vivado*.backup.jou
+vivado*.backup.log
+webtalk*
+usage_statistics_webtalk.*
+*.bit
+*.bin
+*.ltx

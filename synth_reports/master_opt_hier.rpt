@@ -1,0 +1,59 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Wed Dec  9 00:18:14 2026
+| Host         : LAPTOP-OQ1R9KFV running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file C:/Users/Brian/Desktop/sv/final/synth_reports/master_opt_hier.rpt
+| Design       : top_master
+| Device       : xc7a35tcpg236-1
+| Speed File   : -1
+| Design State : Optimized
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+|       Instance       |      Module      | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++----------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+| top_master           |            (top) |      18516 |      18513 |       0 |    3 | 8190 |      3 |      1 |          8 |
+|   (top_master)       |            (top) |        241 |        241 |       0 |    0 |    2 |      0 |      0 |          0 |
+|   u_comm_master      | pmod_comm_master |       1091 |       1091 |       0 |    0 | 2066 |      0 |      0 |          0 |
+|     (u_comm_master)  | pmod_comm_master |        960 |        960 |       0 |    0 | 1995 |      0 |      0 |          0 |
+|     u_rx             |          uart_rx |         91 |         91 |       0 |    0 |   41 |      0 |      0 |          0 |
+|     u_tx             |          uart_tx |         40 |         40 |       0 |    0 |   30 |      0 |      0 |          0 |
+|   u_engine           |      game_engine |      15271 |      15271 |       0 |    0 | 5672 |      1 |      0 |          6 |
+|     (u_engine)       |      game_engine |       5529 |       5529 |       0 |    0 | 4058 |      0 |      0 |          0 |
+|     u_arbiter        |   combat_arbiter |        286 |        286 |       0 |    0 |    0 |      0 |      0 |          4 |
+|     u_ent_lut        |  entity_stat_lut |        201 |        201 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     u_fsm_wang       |    hero_fsm_wang |       1906 |       1906 |       0 |    0 |   79 |      0 |      0 |          0 |
+|     u_fsm_yang       |    hero_fsm_yang |        389 |        389 |       0 |    0 |   73 |      0 |      0 |          0 |
+|     u_lane_ctrl      |   lane_unit_ctrl |       3803 |       3803 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     u_phys_map       |     map_tile_rom |         16 |         16 |       0 |    0 |    0 |      1 |      0 |          0 |
+|     u_phys_p1        |     hero_physics |        391 |        391 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     u_phys_p2        |   hero_physics_0 |        490 |        490 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     u_proj_aoe       |    proj_aoe_pool |       2265 |       2265 |       0 |    0 | 1462 |      0 |      0 |          2 |
+|     u_stat_wang      |         stat_lut |          1 |          1 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     u_stat_yang      |       stat_lut_1 |          1 |          1 |       0 |    0 |    0 |      0 |      0 |          0 |
+|   u_input_1p         | input_controller |        253 |        253 |       0 |    0 |  174 |      0 |      0 |          0 |
+|     u_jstk2          | jstk2_spi_master |        125 |        125 |       0 |    0 |   84 |      0 |      0 |          0 |
+|     u_ps2_mouse      |   ps2_mouse_ctrl |        128 |        128 |       0 |    0 |   90 |      0 |      0 |          0 |
+|   u_ui_1p            |         board_ui |         54 |         54 |       0 |    0 |   94 |      0 |      0 |          0 |
+|     (u_ui_1p)        |         board_ui |         50 |         50 |       0 |    0 |   76 |      0 |      0 |          0 |
+|     u_seg7           |      seg7_driver |          4 |          4 |       0 |    0 |   18 |      0 |      0 |          0 |
+|   u_vga_1p           |     vga_renderer |       2180 |       2177 |       0 |    3 |  159 |      2 |      1 |          2 |
+|     (u_vga_1p)       |     vga_renderer |       2144 |       2144 |       0 |    0 |  129 |      0 |      0 |          2 |
+|     u_tilemap_bg     | tilemap_renderer |         36 |         33 |       0 |    3 |   30 |      2 |      1 |          0 |
+|       (u_tilemap_bg) | tilemap_renderer |         24 |         21 |       0 |    3 |   30 |      0 |      0 |          0 |
+|       u_map          |          map_rom |          0 |          0 |       0 |    0 |    0 |      1 |      0 |          0 |
+|       u_tile         |         tile_rom |         12 |         12 |       0 |    0 |    0 |      1 |      1 |          0 |
+|   u_vga_sync         |         vga_sync |         28 |         28 |       0 |    0 |   23 |      0 |      0 |          0 |
++----------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+
+

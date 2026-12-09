@@ -1,0 +1,49 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Wed Dec  9 13:43:32 2026
+| Host         : LAPTOP-OQ1R9KFV running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file C:/Users/Brian/Desktop/sv/final/synth_reports/top_slave_opt_hier.rpt
+| Design       : top_slave
+| Device       : xc7a35tcpg236-1
+| Speed File   : -1
+| Design State : Optimized
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-------------------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+|            Instance           |      Module      | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++-------------------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+| top_slave                     |            (top) |       6215 |       6189 |       0 |   26 | 7568 |      3 |      1 |          2 |
+|   (top_slave)                 |            (top) |        368 |        368 |       0 |    0 |    2 |      0 |      0 |          0 |
+|   u_comm_slave                |  pmod_comm_slave |        201 |        178 |       0 |   23 | 3594 |      0 |      0 |          0 |
+|     (u_comm_slave)            |  pmod_comm_slave |         83 |         60 |       0 |   23 | 3523 |      0 |      0 |          0 |
+|     u_rx                      |          uart_rx |         91 |         91 |       0 |    0 |   41 |      0 |      0 |          0 |
+|     u_tx                      |          uart_tx |         27 |         27 |       0 |    0 |   30 |      0 |      0 |          0 |
+|   u_input_2p                  | input_controller |        294 |        294 |       0 |    0 |  245 |      0 |      0 |          0 |
+|     gen_sw_reload.u_sw_reload |    sw_reload_det |         29 |         29 |       0 |    0 |   44 |      0 |      0 |          0 |
+|     u_jstk2                   | jstk2_spi_master |         70 |         70 |       0 |    0 |   84 |      0 |      0 |          0 |
+|     u_ps2_mouse               |   ps2_mouse_ctrl |        195 |        195 |       0 |    0 |  117 |      0 |      0 |          0 |
+|   u_state_buf                 |     state_buffer |       2738 |       2738 |       0 |    0 | 3192 |      0 |      0 |          0 |
+|   u_ui_2p                     |         board_ui |         54 |         54 |       0 |    0 |   85 |      0 |      0 |          0 |
+|     (u_ui_2p)                 |         board_ui |         50 |         50 |       0 |    0 |   67 |      0 |      0 |          0 |
+|     u_seg7                    |      seg7_driver |          4 |          4 |       0 |    0 |   18 |      0 |      0 |          0 |
+|   u_vga_2p                    |     vga_renderer |       2928 |       2925 |       0 |    3 |  427 |      3 |      1 |          2 |
+|     (u_vga_2p)                |     vga_renderer |       2772 |       2772 |       0 |    0 |  397 |      1 |      0 |          2 |
+|     u_spr_rom                 |       sprite_rom |         73 |         73 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     u_tilemap_bg              | tilemap_renderer |         83 |         80 |       0 |    3 |   30 |      2 |      1 |          0 |
+|       (u_tilemap_bg)          | tilemap_renderer |         31 |         28 |       0 |    3 |   30 |      0 |      0 |          0 |
+|       u_map                   |          map_rom |         40 |         40 |       0 |    0 |    0 |      1 |      0 |          0 |
+|       u_tile                  |         tile_rom |         12 |         12 |       0 |    0 |    0 |      1 |      1 |          0 |
+|   u_vga_sync                  |         vga_sync |        118 |        118 |       0 |    0 |   23 |      0 |      0 |          0 |
++-------------------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+
+
